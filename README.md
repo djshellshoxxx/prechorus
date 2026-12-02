@@ -1,5 +1,11 @@
 # PreChorus
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 32-Voice Swarm & Convergence Engine for vocals, instruments, and hits. Built for modern pop, EDM, future bass, dubstep, and breaks. VST3 + CLAP + Standalone (Windows and Linux), AU on macOS builds, made with JUCE.
 
 **Download:** see the [Releases](https://github.com/djshellshoxxx/prechorus/releases) page for the v0.0.1 beta installer, portable app, VST3 and CLAP. Release notes: [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md).
